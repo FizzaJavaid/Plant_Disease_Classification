@@ -1,0 +1,110 @@
+🌱 Potato Leaf Disease Classification using TensorFlow CNN
+
+ 📌 Project Overview
+This project uses Deep Learning and Computer Vision techniques to automatically classify potato leaf images into three categories:
+* Potato Early Blight
+* Potato Late Blight
+* Healthy Potato Leaf
+The model is built using TensorFlow and Keras with a Convolutional Neural Network (CNN). The goal is to assist in early disease detection and support precision agriculture practices.
+
+🎯 Objective
+Plant diseases can significantly reduce crop yield and quality. Manual disease identification is time-consuming and requires expertise.
+The objective of this project is to develop a CNN-based image classification model capable of automatically detecting potato leaf diseases from images.
+
+📂 Dataset
+The project uses the PlantVillage Dataset, containing images of potato leaves belonging to three classes:
+       Class           |             Description                                  
+Potato___Early_blight  | Potato leaf affected by Early Blight disease 
+Potato___Late_blight   | Potato leaf affected by Late Blight disease  
+Potato___healthy       | Healthy potato leaf                          
+
+🛠 Technologies Used
+* Python
+* TensorFlow
+* Keras
+* NumPy
+* Deep Learning
+* Convolutional Neural Networks (CNN)
+
+🧠 Model Architecture
+The CNN architecture consists of:
+1. Rescaling Layer
+2. Convolution Layer (32 Filters)
+3. Max Pooling Layer
+4. Convolution Layer (64 Filters)
+5. Max Pooling Layer
+6. Convolution Layer (128 Filters)
+7. Max Pooling Layer
+8. Flatten Layer
+9. Dense Layer (128 Neurons)
+10. Output Layer (3 Classes, Softmax Activation)
+
+Architecture Summary:
+Input Image (128×128×3)
+        ↓
+Rescaling
+        ↓
+Conv2D (32) + ReLU
+        ↓
+MaxPooling
+        ↓
+Conv2D (64) + ReLU
+        ↓
+MaxPooling
+        ↓
+Conv2D (128) + ReLU
+        ↓
+MaxPooling
+        ↓
+Flatten
+        ↓
+Dense (128)
+        ↓
+Dense (3) Softmax
+
+⚙️ Data Preprocessing
+The dataset is loaded using TensorFlow's `image_dataset_from_directory()` function.
+
+Preprocessing Steps
+* Automatic image loading
+* Image resizing to 128×128 pixels
+* Batch size of 32
+* 80% Training Data
+* 20% Validation Data
+* Dataset caching and prefetching for faster training
+
+🚀 Model Training
+The model is compiled using:
+* Optimizer: Adam
+* Loss Function: Sparse Categorical Crossentropy
+* Metric: Accuracy
+Training is performed for 10 epochs.
+
+📈 Model Evaluation
+The trained model is evaluated using the validation dataset.
+Accuracy is displayed after training.
+
+💾 Model Saving
+The trained model is saved using TensorFlow's native Keras format.
+This allows the model to be reused without retraining.
+
+🔍 Prediction on New Images
+A saved model can be loaded and used to classify new potato leaf images.
+Example prediction output;
+Prediction: Healthy
+
+📚 Learning Outcomes
+Through this project, the following skills were developed:
+* Image Classification
+* Deep Learning Fundamentals
+* Convolutional Neural Networks (CNNs)
+* TensorFlow and Keras
+* Data Preprocessing
+* Model Training and Evaluation
+* Computer Vision Applications in Agriculture
+
+🔮 Future Improvements
+* Data Augmentation
+* Web Application Deployment
+* Mobile Application Integration
+* Support for Additional Crop Diseases
